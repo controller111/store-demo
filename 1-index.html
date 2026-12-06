@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>بيت الزيتون | متجر أدوات منزلية — نموذج توضيحي</title>
+<meta name="description" content="نموذج توضيحي لصفحة متجر إلكتروني متوافقة مع الموبايل من إعداد محمد مصطفى." />
+<style>
+  :root{
+    --olive:#3f5d43; --olive-d:#26382a; --sand:#f7f2e8; --clay:#bf6a3c;
+    --ink:#221f1b; --muted:#6d6558; --card:#ffffff; --line:#e7dfd0;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Noto Kufi Arabic","Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+    background:var(--sand); color:var(--ink); line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{margin:0;line-height:1.35}
+  .wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 16px}
+  .demo-bar{background:var(--olive-d);color:#fff;font-size:13px;text-align:center;padding:9px 14px}
+  .demo-bar b{color:#f0d9a8}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(247,242,232,.97);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;color:var(--olive-d)}
+  .brand svg{width:36px;height:36px;flex:0 0 auto}
+  .brand small{display:block;font-size:11px;font-weight:400;color:var(--muted);line-height:1}
+  nav.links{display:none;gap:24px;font-size:15px;color:var(--muted)}
+  nav.links a:hover{color:var(--olive)}
+  .cart-btn{display:flex;align-items:center;gap:8px;background:var(--olive);color:#fff;border:0;border-radius:999px;padding:9px 16px;font:inherit;font-size:14px;cursor:pointer}
+  .cart-btn .count{background:#f0d9a8;color:var(--olive-d);border-radius:999px;min-width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:700}
+
+  .hero{padding:26px 0 8px}
+  .hero-in{display:grid;gap:22px;align-items:center}
+  .tag{display:inline-block;background:#e9e1cf;color:#5a523f;border-radius:999px;padding:5px 14px;font-size:12.5px}
+  .hero h1{font-size:31px;margin:14px 0 10px;color:var(--olive-d)}
+  .hero p{color:var(--muted);font-size:15.5px;margin:0 0 18px}
+  .cta{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:13px 22px;font-size:15px;font-weight:600;border:1.5px solid transparent;cursor:pointer;font-family:inherit}
+  .btn-primary{background:var(--clay);color:#fff}
+  .btn-ghost{background:transparent;border-color:#c9bfa9;color:var(--olive-d)}
+  .trust{list-style:none;display:flex;flex-wrap:wrap;gap:14px;padding:0;margin:20px 0 0;font-size:13px;color:var(--muted)}
+  .trust li{display:flex;align-items:center;gap:6px}
+  .trust svg{width:16px;height:16px;color:var(--olive)}
+  .hero-art{background:linear-gradient(160deg,#ece2cd,#dfe6d6);border-radius:22px;padding:18px;display:flex;align-items:center;justify-content:center}
+
+  .strip{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:22px 0 6px}
+  .feature{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;gap:10px;align-items:flex-start}
+  .feature svg{width:24px;height:24px;color:var(--olive);flex:0 0 auto;margin-top:3px}
+  .feature b{display:block;font-size:13.5px}
+  .feature span{font-size:12px;color:var(--muted);line-height:1.5}
+
+  section{padding:30px 0}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:18px}
+  .sec-head h2{font-size:23px;color:var(--olive-d)}
+  .sec-head p{margin:0;color:var(--muted);font-size:13.5px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+  .card .art{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:#f2ece0}
+  .card .art svg{width:78%;height:78%}
+  .card .body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .card h3{font-size:14.5px}
+  .card .desc{font-size:12px;color:var(--muted);line-height:1.6;flex:1}
+  .price{font-weight:700;color:var(--clay);font-size:15px}
+  .price small{font-weight:400;color:var(--muted);font-size:11px;text-decoration:line-through;margin-inline-start:6px}
+  .add{background:#eef1e9;color:var(--olive-d);border:0;border-radius:10px;padding:9px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+  .add:hover{background:#e3e9db}
+
+  .about{background:var(--olive-d);color:#f4efe4;border-radius:22px;padding:26px 20px}
+  .about h2{color:#fff;font-size:22px;margin-bottom:10px}
+  .about p{color:#d8d2c4;font-size:14.5px;margin:0 0 18px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center}
+  .stats div{background:rgba(255,255,255,.07);border-radius:14px;padding:12px 6px}
+  .stats b{display:block;font-size:20px;color:#f0d9a8}
+  .stats span{font-size:11.5px;color:#cfc8b8}
+
+  .quotes{display:grid;gap:14px}
+  .quote{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+  .quote p{margin:0 0 10px;font-size:14px;color:#3d3a33}
+  .quote .who{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:8px}
+  .avatar{width:28px;height:28px;border-radius:50%;background:#e6dfcd;display:inline-flex;align-items:center;justify-content:center;font-size:12px;color:var(--olive-d);font-weight:700}
+
+  .contact{display:grid;gap:18px}
+  .form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+  .field{margin-bottom:12px}
+  .field label{display:block;font-size:13px;margin-bottom:6px;color:#4a463d}
+  .field input,.field textarea{width:100%;border:1.5px solid #ded5c3;border-radius:10px;padding:11px 12px;font:inherit;font-size:14px;background:#fdfbf6;color:var(--ink)}
+  .field textarea{min-height:96px;resize:vertical}
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--olive)}
+  .note{font-size:12px;color:var(--muted);margin-top:10px}
+  .form-msg{display:none;margin-top:12px;background:#e8f0e4;color:#2f4a33;border-radius:10px;padding:10px 12px;font-size:13px}
+  .form-msg.show{display:block}
+  .contact-info{display:flex;flex-direction:column;gap:10px;font-size:14px;color:var(--muted)}
+  .contact-info a{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--ink)}
+  .contact-info svg{width:19px;height:19px;color:var(--olive)}
+
+  footer{background:#efe8d9;border-top:1px solid var(--line);margin-top:10px;padding:22px 0 30px;font-size:12.5px;color:var(--muted)}
+  footer .fw{display:flex;flex-direction:column;gap:8px}
+  footer b{color:var(--olive-d)}
+
+  .wa{position:fixed;inset-inline-start:16px;bottom:18px;z-index:60;display:flex;align-items:center;gap:9px;background:#25d366;color:#08351a;border-radius:999px;padding:12px 16px;font-weight:700;font-size:13.5px;box-shadow:0 8px 22px rgba(0,0,0,.18)}
+  .wa svg{width:22px;height:22px}
+
+  .toast{position:fixed;inset-inline:0;bottom:84px;margin:auto;width:max-content;max-width:88%;background:var(--olive-d);color:#fff;padding:10px 18px;border-radius:999px;font-size:13px;opacity:0;transform:translateY(8px);transition:.25s;pointer-events:none;z-index:70}
+  .toast.show{opacity:1;transform:translateY(0)}
+
+  @media (min-width:720px){
+    .hero h1{font-size:42px}
+    .hero p{font-size:17px}
+    .hero-in{grid-template-columns:1.05fr .95fr;gap:34px}
+    nav.links{display:flex}
+    .strip{grid-template-columns:repeat(4,1fr)}
+    .grid{grid-template-columns:repeat(4,1fr)}
+    .quotes{grid-template-columns:1fr 1fr}
+    .contact{grid-template-columns:1.1fr .9fr}
+    .about{padding:38px 34px}
+    section{padding:44px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-bar">نموذج توضيحي من إعداد <b>محمد مصطفى</b> — المحتوى والمنتجات والأسعار خيالية</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#3f5d43"/><path d="M32 15c7 3 12 9 12 16 0 8-5 14-12 18-7-4-12-10-12-18 0-7 5-13 12-16z" fill="#e9e1cf"/><path d="M32 22v22" stroke="#3f5d43" stroke-width="2.4" stroke-linecap="round"/><path d="M32 30l6-5M32 36l-6-5" stroke="#3f5d43" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span>بيت الزيتون<small>أدوات منزلية بلمسة يدوية</small></span>
+    </a>
+    <nav class="links">
+      <a href="#products">المنتجات</a>
+      <a href="#about">عن المتجر</a>
+      <a href="#reviews">آراء العملاء</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <button class="cart-btn" type="button" onclick="toast('هذه نسخة توضيحية — السلة غير مفعّلة')">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.6"/><circle cx="18" cy="20" r="1.6"/><path d="M2 3h3l2.6 12.4A2 2 0 0 0 9.6 17h8.2a2 2 0 0 0 2-1.6L21.5 7H6"/></svg>
+      السلة <span class="count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <span class="tag">صناعة يدوية · توصيل لجميع المحافظات</span>
+        <h1>كل ما يجعل البيت أدفأ</h1>
+        <p>أدوات منزلية مختارة بعناية: زجاج مزخرف، سجاد قطني منسوج يدويًا، وإضاءة خشبية دافئة. اطلب في دقيقة واحدة، والدفع عند الاستلام.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#products">تسوّق الآن</a>
+          <a class="btn btn-ghost" href="#contact">اطلب عبر واتساب</a>
+        </div>
+        <ul class="trust">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> توصيل خلال ٣ أيام</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> دفع عند الاستلام</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> استبدال خلال ١٤ يومًا</li>
+        </ul>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 420 300" role="img" aria-label="رسم توضيحي لمنتجات منزلية">
+          <rect x="18" y="196" width="384" height="14" rx="7" fill="#c9bda2"/>
+          <rect x="60" y="120" width="86" height="76" rx="10" fill="#fff" stroke="#cbbfa6" stroke-width="3"/>
+          <path d="M146 138h14a18 18 0 0 1 0 36h-14" fill="none" stroke="#cbbfa6" stroke-width="3"/>
+          <rect x="74" y="132" width="58" height="10" rx="5" fill="#bf6a3c"/>
+          <rect x="186" y="96" width="96" height="100" rx="12" fill="#e6dfcd" stroke="#cbbfa6" stroke-width="3"/>
+          <path d="M206 128h56M206 148h56M206 168h38" stroke="#a99a7c" stroke-width="4" stroke-linecap="round"/>
+          <path d="M318 196V150c0-14 12-22 24-22s24 8 24 22v46" fill="#f4efe4" stroke="#cbbfa6" stroke-width="3"/>
+          <path d="M330 196v-46c0-8 6-12 12-12s12 4 12 12v46" fill="#f0d9a8"/>
+          <circle cx="342" cy="118" r="8" fill="#bf6a3c"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="strip">
+      <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3z"/><path d="M14 10h4l3 3v4h-7z"/><circle cx="7" cy="19" r="1.8"/><circle cx="17.5" cy="19" r="1.8"/></svg><div><b>شحن سريع</b><span>خلال ٣ أيام عمل لكل المحافظات</span></div></div>
+      <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M2 10h20"/></svg><div><b>دفع عند الاستلام</b><span>تدفع بعد أن تستلم وتتأكد</span></div></div>
+      <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 4v6c0 4-3 7-7 8-4-1-7-4-7-8V7z"/><path d="M9 12l2 2 4-4"/></svg><div><b>ضمان الجودة</b><span>استبدال فوري لأي عيب في المنتج</span></div></div>
+      <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a3 3 0 0 1-3 3H8l-5 3V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3z"/></svg><div><b>دعم على واتساب</b><span>نرد على استفساراتك في دقائق</span></div></div>
+    </div>
+  </div>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><h2>الأكثر طلبًا</h2><p>منتجات مختارة من ورش صغيرة</p></div>
+        <a class="btn btn-ghost" style="padding:9px 16px;font-size:13px" href="#contact">اطلب قائمة كاملة</a>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="art"><svg viewBox="0 0 120 90" role="img" aria-label="طقم أكواب"><rect x="20" y="30" width="34" height="42" rx="6" fill="#fff" stroke="#cbbfa6" stroke-width="3"/><path d="M54 40h8a12 12 0 0 1 0 22h-8" fill="none" stroke="#cbbfa6" stroke-width="3"/><rect x="66" y="36" width="34" height="36" rx="6" fill="#f7f2e8" stroke="#cbbfa6" stroke-width="3"/><path d="M72 48h22M72 58h16" stroke="#bf6a3c" stroke-width="3" stroke-linecap="round"/></svg></div>
+          <div class="body">
+            <h3>طقم أكواب زجاجي مزخرف</h3>
+            <div class="desc">٦ أكواب زجاج مقاوم للحرارة، نقش يدوي، مناسب للشاي والمشروبات الساخنة.</div>
+            <div class="price">٤٥٠ ج.م <small>٥٢٠</small></div>
+            <button class="add" type="button" onclick="addToCart('طقم أكواب زجاجي مزخرف')">أضف إلى السلة</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art"><svg viewBox="0 0 120 90" role="img" aria-label="سجادة قطنية"><rect x="16" y="24" width="88" height="46" rx="4" fill="#e6dfcd" stroke="#cbbfa6" stroke-width="3"/><path d="M28 24v46M44 24v46M60 24v46M76 24v46M92 24v46" stroke="#c9bda2" stroke-width="3"/><rect x="16" y="60" width="88" height="10" fill="#bf6a3c" opacity=".55"/></svg></div>
+          <div class="body">
+            <h3>سجادة قطنية منسوجة يدويًا</h3>
+            <div class="desc">مقاس ١٢٠×١٨٠ سم، قطن طبيعي، ألوان ترابية تناسب الصالون وغرفة النوم.</div>
+            <div class="price">١٢٥٠ ج.م</div>
+            <button class="add" type="button" onclick="addToCart('سجادة قطنية منسوجة يدويًا')">أضف إلى السلة</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art"><svg viewBox="0 0 120 90" role="img" aria-label="مصباح طاولة"><path d="M46 22h28l14 30H32z" fill="#f0d9a8" stroke="#cbbfa6" stroke-width="3"/><rect x="56" y="52" width="8" height="22" fill="#c9bda2"/><rect x="44" y="74" width="32" height="7" rx="3" fill="#a99a7c"/></svg></div>
+          <div class="body">
+            <h3>مصباح طاولة خشبي</h3>
+            <div class="desc">قاعدة خشب زان، إضاءة دافئة قابلة للتعديل، مناسب للمكتب أو الكومودينو.</div>
+            <div class="price">٨٩٠ ج.م</div>
+            <button class="add" type="button" onclick="addToCart('مصباح طاولة خشبي')">أضف إلى السلة</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art"><svg viewBox="0 0 120 90" role="img" aria-label="طقم أواني"><ellipse cx="60" cy="42" rx="34" ry="10" fill="#e6dfcd" stroke="#cbbfa6" stroke-width="3"/><path d="M26 42v18c0 8 15 14 34 14s34-6 34-14V42" fill="#f7f2e8" stroke="#cbbfa6" stroke-width="3"/><path d="M20 46h-8M100 46h8" stroke="#a99a7c" stroke-width="4" stroke-linecap="round"/></svg></div>
+          <div class="body">
+            <h3>طقم أواني من الحجر</h3>
+            <div class="desc">٤ قطع طهي بحجر طبيعي غير لاصق، تصلح لكل أنواع المواقد.</div>
+            <div class="price">٢١٠٠ ج.م <small>٢٤٠٠</small></div>
+            <button class="add" type="button" onclick="addToCart('طقم أواني من الحجر')">أضف إلى السلة</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section id="about" style="padding-top:0">
+      <div class="about">
+        <h2>عن بيت الزيتون</h2>
+        <p>بدأنا بورشة صغيرة في ٢٠٢١، والآن نعمل مع ١٤ ورشة محلية تشاركنا نفس الفكرة: منتج بسيط، خامة نظيفة، وسعر عادل. كل قطعة تمر على فحص يدوي قبل التغليف.</p>
+        <div class="stats">
+          <div><b>٤٫٩/٥</b><span>تقييم العملاء</span></div>
+          <div><b>+٣٢٠٠</b><span>طلب مكتمل</span></div>
+          <div><b>١٤</b><span>ورشة شريكة</span></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section id="reviews" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>آراء العملاء</h2><p>نماذج تجريبية لأغراض العرض</p></div></div>
+      <div class="quotes">
+        <div class="quote">
+          <p>"وصل الطقم مغلف بشكل ممتاز، والأكواب أجمل من الصور. هطلب تاني أكيد."</p>
+          <div class="who"><span class="avatar">ن</span> ن. سامي — القاهرة</div>
+        </div>
+        <div class="quote">
+          <p>"السجادة خامتها تقيلة ولونها هادي. التوصيل كان أسرع من المتوقع بيوم."</p>
+          <div class="who"><span class="avatar">م</span> م. عبد الرحمن — طنطا</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>تواصل معنا</h2><p>ابعتلنا احتياجك ونرد عليك بنفس اليوم</p></div></div>
+      <div class="contact">
+        <form class="form" id="contactForm" onsubmit="return sendForm(event)">
+          <div class="field"><label for="name">الاسم</label><input id="name" name="name" type="text" placeholder="اكتب اسمك" required /></div>
+          <div class="field"><label for="phone">رقم الموبايل</label><input id="phone" name="phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" required /></div>
+          <div class="field"><label for="msg">الرسالة</label><textarea id="msg" name="msg" placeholder="عايز أعرف المتاح من السجاد والأسعار"></textarea></div>
+          <button class="btn btn-primary" type="submit" style="width:100%">إرسال الطلب</button>
+          <div class="form-msg" id="formMsg">تم استلام طلبك (نموذج تجريبي — البيانات لا تُرسل فعليًا).</div>
+          <p class="note">* هذه الصفحة نموذج توضيحي، ونموذج التواصل غير مرتبط بخادم.</p>
+        </form>
+        <div class="contact-info">
+          <a href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2.2 0 1.3.9 2.6 1 2.7.1.2 1.7 2.8 4.2 3.8 2.1.8 2.5.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2z"/></svg>
+            واتساب: 0100 000 0000 (رقم تجريبي)
+          </a>
+          <a href="mailto:hello@example.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+            hello@example.com (بريد تجريبي)
+          </a>
+          <a href="#top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            طنطا، الغربية — استلام من الورشة
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap fw">
+    <div><b>بيت الزيتون</b> — متجر افتراضي لأغراض العرض فقط.</div>
+    <div>نموذج توضيحي من إعداد محمد مصطفى. جميع الأسماء والمنتجات والأسعار والبيانات خيالية، ولا تمثل متجرًا أو شركة حقيقية.</div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/201000000000" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2.2 0 1.3.9 2.6 1 2.7.1.2 1.7 2.8 4.2 3.8 2.1.8 2.5.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2z"/></svg>
+  واتساب
+</a>
+
+<div class="toast" id="toast"></div>
+
+<script>
+  var cart = 0;
+  function addToCart(name){
+    cart++;
+    document.getElementById('cartCount').textContent = cart;
+    toast('تمت إضافة "' + name + '" إلى السلة (نموذج توضيحي)');
+  }
+  function sendForm(e){
+    e.preventDefault();
+    document.getElementById('formMsg').classList.add('show');
+    return false;
+  }
+  var t;
+  function toast(msg){
+    var el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(t);
+    t = setTimeout(function(){ el.classList.remove('show'); }, 2600);
+  }
+</script>
+</body>
+</html>
